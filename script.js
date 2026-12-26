@@ -25,60 +25,62 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     // =====================================================
-    // 2. MOBILE NAVIGATION
-    // =====================================================
+// 2. MOBILE NAVIGATION
+// =====================================================
 
-    const menuToggle = document.querySelector(".menu-toggle");
-    const navMenu = document.querySelector(".nav-menu, .nav-links");
+const menuToggle = document.querySelector(".menu-toggle");
+const navMenu = document.querySelector(".nav-menu");
 
-    if (menuToggle && navMenu) {
+if (menuToggle && navMenu) {
 
-        menuToggle.addEventListener("click", () => {
-
-            navMenu.classList.toggle("active");
-
-            const isOpen = navMenu.classList.contains("active");
-
-            menuToggle.setAttribute("aria-expanded", String(isOpen));
-
-            const icon = menuToggle.querySelector("i");
-
-            if (icon) {
-                icon.classList.toggle("fa-bars", !isOpen);
-                icon.classList.toggle("fa-xmark", isOpen);
-            }
-        });
-
-        navMenu.querySelectorAll("a").forEach(link => {
-
-            link.addEventListener("click", () => {
-
-                navMenu.classList.remove("active");
-
-                menuToggle.setAttribute("aria-expanded", "false");
-
-                const icon = menuToggle.querySelector("i");
-
-                if (icon) {
-                    icon.classList.add("fa-bars");
-                    icon.classList.remove("fa-xmark");
-                }
-            });
-        });
-
-        document.addEventListener("click", event => {
-
-            if (
-                !navMenu.contains(event.target) &&
-                !menuToggle.contains(event.target)
-            ) {
-                navMenu.classList.remove("active");
-
-                menuToggle.setAttribute("aria-expanded", "false");
-            }
-        });
+    function closeMobileMenu() {
+        navMenu.classList.remove("active");
+        menuToggle.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
     }
 
+    menuToggle.addEventListener("click", (event) => {
+
+        event.stopPropagation();
+
+        const isOpen = navMenu.classList.toggle("active");
+
+        menuToggle.classList.toggle("active", isOpen);
+
+        menuToggle.setAttribute(
+            "aria-expanded",
+            String(isOpen)
+        );
+    });
+
+    navMenu.querySelectorAll("a").forEach(link => {
+
+        link.addEventListener("click", () => {
+            closeMobileMenu();
+        });
+
+    });
+
+    document.addEventListener("click", event => {
+
+        if (
+            !navMenu.contains(event.target) &&
+            !menuToggle.contains(event.target)
+        ) {
+            closeMobileMenu();
+        }
+
+    });
+
+    window.addEventListener("resize", () => {
+
+        if (window.innerWidth > 850) {
+            closeMobileMenu();
+        }
+
+    });
+
+}
 
     // =====================================================
     // 3. HEADER SCROLL EFFECT
