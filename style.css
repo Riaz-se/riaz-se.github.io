@@ -1309,14 +1309,6 @@ section {
     margin-top: 5px;
 }
 
-.stack-mark {
-    color: var(--cyan);
-
-    font-size: 0.75rem;
-    font-weight: 800;
-    letter-spacing: 1px;
-}
-
 .core-stack-list {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
