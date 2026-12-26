@@ -1,14 +1,18 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Md. Riazul Islam — Full Stack Developer and AI/ML Researcher.">
+    <meta name="description" content="Md. Riazul Islam — Software Engineer and AI/ML Researcher.">
     <meta name="theme-color" content="#080F1E">
 
-    <title>Md. Riazul Islam | Full Stack Developer & AI/ML Researcher</title>
+    <meta property="og:title" content="Md. Riazul Islam | Software Engineer & AI/ML Researcher">
+    <meta property="og:description" content="Software Engineer and AI/ML Researcher building intelligent software solutions.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://github.com/Riaz-se.png">
+
+    <title>Md. Riazul Islam | Software Engineer & AI/ML Researcher</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,6 +21,7 @@
 
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="https://github.com/Riaz-se.png">
+
 </head>
 
 <body>
@@ -30,36 +35,73 @@
 
     <!-- NAVIGATION -->
     <header class="header" id="header">
+
         <nav class="navbar container">
 
-            <a href="#home" class="logo">Riaz<span>.</span></a>
+            <a href="#home" class="logo">
+                Riaz<span>.</span>
+            </a>
 
-            <button class="menu-toggle" id="menu-toggle"
-                    aria-label="Toggle navigation"
-                    aria-expanded="false">
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="nav-menu"
+                type="button"
+            >
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
 
             <ul class="nav-menu" id="nav-menu">
-                <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#research" class="nav-link">Research</a></li>
-                <li><a href="#education" class="nav-link">Education</a></li>
-                <li><a href="#contact" class="nav-link nav-contact">Contact</a></li>
+
+                <li>
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+
+                <li>
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+
+                <li>
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+
+                <li>
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+
+                <li>
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+
+                <li>
+                    <a href="#research" class="nav-link">Research</a>
+                </li>
+
+                <li>
+                    <a href="#education" class="nav-link">Education</a>
+                </li>
+
+                <li>
+                    <a href="#contact" class="nav-link nav-contact">Contact</a>
+                </li>
+
             </ul>
 
         </nav>
+
     </header>
 
 
     <main>
 
-        <!-- HERO -->
+        <!-- =========================================
+             HERO SECTION
+        ========================================== -->
+
         <section class="hero section" id="home">
 
             <div class="hero-glow hero-glow-one"></div>
@@ -67,6 +109,7 @@
 
             <div class="container hero-grid">
 
+                <!-- HERO CONTENT -->
                 <div class="hero-content">
 
                     <div class="availability">
@@ -74,16 +117,18 @@
                         Open to Opportunities
                     </div>
 
-                    <p class="eyebrow">HELLO, I'M</p>
-
-                    <h1>
-                        Md. Riazul <span>Islam</span>
+                    <div class="hero-intro">
+                        <span class="hero-greeting">Hello, I'm</span>
+                    </div>
+                    <h1 class="hero-name">
+                        <span class="name-first">Md.</span>
+                        <span class="name-last">Riazul Islam</span>
                     </h1>
 
-                    <h2>
-                        Software Engineer <span>&</span><br>
-                        AI/ML Researcher
-                    </h2>
+                   <div class="hero-role-badge">
+                        <span class="role-indicator"></span>
+                        <h2>Software Engineer <span>&</span> AI/ML Researcher</h2>
+                    </div>
 
                     <p class="hero-description">
                         Building intelligent software solutions through
@@ -91,55 +136,163 @@
                         and research-driven innovation.
                     </p>
 
+
+                    <!-- HERO BUTTONS -->
                     <div class="hero-actions">
 
                         <a href="#contact" class="btn btn-primary">
                             Let's Connect ↗
                         </a>
 
-                        <button type="button"
+                        <button
+                            type="button"
                             class="btn btn-outline"
-                            id="download-cv-hero">
-                        <svg width="18" height="18"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true">
-                            <path d="M12 3v12"></path>
-                            <path d="m7 10 5 5 5-5"></path>
-                            <path d="M5 21h14"></path>
-                        </svg>
-                        Download CV
-                    </button>
+                            id="download-cv-hero"
+                        >
+
+                            <svg
+                                width="18"
+                                height="18"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+                                <path d="M12 3v12"></path>
+                                <path d="m7 10 5 5 5-5"></path>
+                                <path d="M5 21h14"></path>
+                            </svg>
+
+                            Download CV
+
+                        </button>
 
                     </div>
 
-                    <div class="hero-socials">
 
-                        <a href="https://github.com/Riaz-se"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
+                    <!-- HERO METRICS AND SOCIAL ICONS -->
+                    <div class="hero-bottom-row">
 
-                        <a href="https://www.linkedin.com/in/hasan-mahadi-riaz/"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            LinkedIn ↗
-                        </a>
+                        <div class="hero-metrics">
 
-                        <a href="mailto:riazul.islam.se@gmail.com">
-                            Email ↗
-                        </a>
+                            <div class="hero-metric">
+                                <strong>3+</strong>
+                                <span>
+                                    Years Building<br>
+                                    Backends
+                                </span>
+                            </div>
+
+                            <div class="hero-metric">
+                                <strong>5+</strong>
+                                <span>
+                                    Years Teaching<br>
+                                    & Training
+                                </span>
+                            </div>
+
+                            <div class="hero-metric">
+                                <strong>20+</strong>
+                                <span>
+                                    Projects<br>
+                                    Delivered
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                        <!-- SOCIAL ICONS -->
+                        <div class="hero-social-icons">
+
+                            <!-- GitHub -->
+                            <a
+                                href="https://github.com/Riaz-se"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="GitHub"
+                                title="GitHub"
+                            >
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path
+                                        fill="currentColor"
+                                        d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.62 5.23-5.11 5.51.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9z"
+                                    />
+                                </svg>
+                            </a>
+
+
+                            <!-- Facebook -->
+                            <a
+                                href="https://www.facebook.com/RiazDbhaijaan"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Facebook"
+                                title="Facebook"
+                            >
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path
+                                        fill="currentColor"
+                                        d="M13.4 21v-8.2h2.8l.42-3.2H13.4V7.55c0-.93.26-1.56 1.6-1.56h1.71V3.12c-.3-.04-1.35-.12-2.57-.12-2.55 0-4.3 1.56-4.3 4.43V9.6H7v3.2h2.84V21h3.56z"
+                                    />
+                                </svg>
+                            </a>
+
+
+                            <!-- LinkedIn -->
+                            <a
+                                href="https://www.linkedin.com/in/hasan-mahadi-riaz/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="LinkedIn"
+                                title="LinkedIn"
+                            >
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path
+                                        fill="currentColor"
+                                        d="M20.45 2H3.55C2.7 2 2 2.67 2 3.5v17c0 .83.7 1.5 1.55 1.5h16.9c.86 0 1.55-.67 1.55-1.5v-17c0-.83-.69-1.5-1.55-1.5zM8 18.5H5V9h3v9.5zM6.5 7.7a1.74 1.74 0 1 1 0-3.48 1.74 1.74 0 0 1 0 3.48zM19 18.5h-3v-4.62c0-1.1-.02-2.51-1.53-2.51-1.54 0-1.77 1.2-1.77 2.43v4.7h-3V9h2.88v1.3h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6v5.16z"
+                                    />
+                                </svg>
+                            </a>
+
+
+                            <!-- Email -->
+                            <a
+                                href="mailto:riazul.islam.se@gmail.com"
+                                aria-label="Email"
+                                title="Email"
+                            >
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        d="M3 5h18v14H3z"
+                                    />
+                                    <path
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        d="m3 6 9 7 9-7"
+                                    />
+                                </svg>
+                            </a>
+
+                        </div>
 
                     </div>
 
                 </div>
 
 
+                <!-- HERO PROFILE -->
                 <div class="hero-visual">
 
                     <div class="profile-frame">
@@ -153,87 +306,123 @@
                                 src="https://github.com/Riaz-se.png"
                                 alt="Md. Riazul Islam"
                                 class="profile-image"
+                                loading="eager"
                             >
 
                         </div>
 
+
+                        <!-- FLOATING CARD -->
                         <div class="floating-card floating-card-top">
+
                             <span class="floating-icon">⌘</span>
+
                             <div>
                                 <strong>Software</strong>
                                 <small>Development</small>
                             </div>
+
                         </div>
 
+
+                        <!-- FLOATING CARD -->
                         <div class="floating-card floating-card-bottom">
+
                             <span class="floating-icon">✦</span>
+
                             <div>
                                 <strong>AI & ML</strong>
                                 <small>Research Focus</small>
                             </div>
+
                         </div>
 
                     </div>
 
-                    <div class="hero-caption">
-                        <span class="caption-line"></span>
-                        <span>Building · Learning · Innovating</span>
-                    </div>
-
                 </div>
 
             </div>
 
 
-            <div class="container hero-highlights">
-
-                <div class="hero-highlight">
-                    <strong>M.Sc.</strong>
-                    <span>Software Engineering</span>
-                </div>
-
-                <div class="hero-highlight">
-                    <strong>4</strong>
-                    <span>Professional & Academic Roles</span>
-                </div>
-
-                <div class="hero-highlight">
-                    <strong>TG-Stack</strong>
-                    <span>Independent Research</span>
-                </div>
-
-            </div>
-
-
+            <!-- SCROLL INDICATOR -->
             <a href="#about" class="scroll-indicator">
+
                 <span class="scroll-line"></span>
                 Scroll to explore
+
             </a>
 
         </section>
 
 
-        <!-- TECHNOLOGY STRIP -->
-        <section class="tech-strip">
-            <div class="container tech-strip-inner">
-                <span>PYTHON</span>
-                <span>DJANGO</span>
-                <span>FASTAPI</span>
-                <span>REACT</span>
-                <span>MACHINE LEARNING</span>
-                <span>DATA SCIENCE</span>
-                <span>GIT & GITHUB</span>
+
+        <!-- =========================================
+             CONTINUOUS SKILLS TICKER
+        ========================================== -->
+
+        <section
+            class="skills-marquee"
+            aria-label="Technologies and skills"
+        >
+
+            <div class="skills-marquee-track">
+
+                <!-- FIRST GROUP -->
+                <div class="skills-marquee-group">
+
+                    <span class="skills-marquee-item">Python</span>
+                    <span class="skills-marquee-item">Django</span>
+                    <span class="skills-marquee-item">FastAPI</span>
+                    <span class="skills-marquee-item">REST APIs</span>
+                    <span class="skills-marquee-item">PHP</span>
+                    <span class="skills-marquee-item">Laravel</span>
+                    <span class="skills-marquee-item">JavaScript</span>
+                    <span class="skills-marquee-item">React</span>
+                    <span class="skills-marquee-item">PostgreSQL</span>
+                    <span class="skills-marquee-item">Machine Learning</span>
+                    <span class="skills-marquee-item">Data Science</span>
+                    <span class="skills-marquee-item">Docker</span>
+
+                </div>
+
+
+                <!-- DUPLICATE GROUP FOR SEAMLESS ANIMATION -->
+                <div
+                    class="skills-marquee-group"
+                    aria-hidden="true"
+                >
+
+                    <span class="skills-marquee-item">Python</span>
+                    <span class="skills-marquee-item">Django</span>
+                    <span class="skills-marquee-item">FastAPI</span>
+                    <span class="skills-marquee-item">REST APIs</span>
+                    <span class="skills-marquee-item">PHP</span>
+                    <span class="skills-marquee-item">Laravel</span>
+                    <span class="skills-marquee-item">JavaScript</span>
+                    <span class="skills-marquee-item">React</span>
+                    <span class="skills-marquee-item">PostgreSQL</span>
+                    <span class="skills-marquee-item">Machine Learning</span>
+                    <span class="skills-marquee-item">Data Science</span>
+                    <span class="skills-marquee-item">Docker</span>
+
+                </div>
+
             </div>
+
         </section>
 
 
-        <!-- ABOUT -->
+
+        <!-- =========================================
+             ABOUT SECTION
+        ========================================== -->
+
         <section class="section about-section" id="about">
 
             <div class="container">
 
                 <div class="section-heading">
-                    <span class="section-label">01Introduction</span>
+                    <span class="section-label">01 — Introduction</span>
                 </div>
 
 
@@ -243,10 +432,9 @@
 
                         <span class="small-accent">WHO I AM</span>
 
-                        <h2 class="who-title">
-                            <span class="who-primary">Full Stack Developer &</span>
-                            <span class="who-secondary">AI/ML Researcher</span>
-                        </h2>
+                            <h3 class="about-role-title">
+                                Software Engineer & AI/ML Researcher
+                            </h3>
 
                         <p>
                             I am Md. Riazul Islam, a Software Engineer
@@ -276,38 +464,66 @@
                     </div>
 
 
+                    <!-- ABOUT INFORMATION CARDS -->
                     <div class="about-side">
 
                         <div class="info-card">
+
                             <span class="info-number">01</span>
+
                             <div>
                                 <h4>Software Engineering</h4>
-                                <p>Building web applications, backend systems, and APIs.</p>
+                                <p>
+                                    Building web applications,
+                                    backend systems, and APIs.
+                                </p>
                             </div>
+
                         </div>
 
+
                         <div class="info-card">
+
                             <span class="info-number">02</span>
+
                             <div>
                                 <h4>AI & Machine Learning</h4>
-                                <p>Exploring predictive modeling and intelligent systems.</p>
+                                <p>
+                                    Exploring predictive modeling
+                                    and intelligent systems.
+                                </p>
                             </div>
+
                         </div>
 
+
                         <div class="info-card">
+
                             <span class="info-number">03</span>
+
                             <div>
                                 <h4>Research & Innovation</h4>
-                                <p>Developing ideas through theory-guided experimentation.</p>
+                                <p>
+                                    Developing ideas through
+                                    theory-guided experimentation.
+                                </p>
                             </div>
+
                         </div>
 
+
                         <div class="info-card">
+
                             <span class="info-number">04</span>
+
                             <div>
                                 <h4>Teaching & Learning</h4>
-                                <p>Supporting academic learning and technical development.</p>
+                                <p>
+                                    Supporting academic learning
+                                    and technical development.
+                                </p>
                             </div>
+
                         </div>
 
                     </div>
@@ -319,14 +535,23 @@
         </section>
 
 
-        <!-- SKILLS -->
+
+        <!-- =========================================
+             SKILLS SECTION
+        ========================================== -->
+
         <section class="section skills-section" id="skills">
 
             <div class="container">
 
                 <div class="section-heading">
-                    <span class="section-label">02Skills</span>
-                    <h2>Technical <span>Expertise</span></h2>
+
+                    <span class="section-label">02 — Skills</span>
+
+                    <h2>
+                        Technical <span>Expertise</span>
+                    </h2>
+
                 </div>
 
 
@@ -334,12 +559,21 @@
                 <div class="core-stack">
 
                     <div class="core-stack-heading">
+
                         <div>
+
                             <span class="small-accent">CORE STACK</span>
+
                             <h3>My Technology Stack</h3>
-                            <p>What I build software with, day to day.</p>
+
+                            <p>
+                                What I build software with, day to day.
+                            </p>
+
                         </div>
+
                         <span class="stack-mark">RI / TECH</span>
+
                     </div>
 
 
@@ -370,58 +604,77 @@
                 </div>
 
 
-                <!-- SKILL CATEGORIES -->
+                <!-- SKILLS GRID -->
                 <div class="skills-grid">
 
                     <div class="skill-card">
+
                         <span class="skill-index">01</span>
+
                         <h3>Programming Languages</h3>
+
                         <div class="skill-tags">
                             <span>Python</span>
                             <span>PHP</span>
                             <span>JavaScript</span>
                         </div>
+
                     </div>
 
 
                     <div class="skill-card">
+
                         <span class="skill-index">02</span>
+
                         <h3>Backend Development</h3>
+
                         <div class="skill-tags">
                             <span>Django</span>
                             <span>FastAPI</span>
                             <span>Laravel</span>
                             <span>REST API</span>
                         </div>
+
                     </div>
 
 
                     <div class="skill-card">
+
                         <span class="skill-index">03</span>
+
                         <h3>Frontend Development</h3>
+
                         <div class="skill-tags">
                             <span>HTML</span>
                             <span>CSS</span>
                             <span>JavaScript</span>
                             <span>React</span>
                         </div>
+
                     </div>
 
 
                     <div class="skill-card">
+
                         <span class="skill-index">04</span>
+
                         <h3>Database Management</h3>
+
                         <div class="skill-tags">
                             <span>SQLite</span>
                             <span>PostgreSQL</span>
                             <span>MySQL</span>
                         </div>
+
                     </div>
 
 
                     <div class="skill-card">
+
                         <span class="skill-index">05</span>
+
                         <h3>AI & Data Science</h3>
+
                         <div class="skill-tags">
                             <span>Machine Learning</span>
                             <span>Deep Learning</span>
@@ -430,12 +683,16 @@
                             <span>Data Analysis</span>
                             <span>LLM Integration</span>
                         </div>
+
                     </div>
 
 
                     <div class="skill-card">
+
                         <span class="skill-index">06</span>
+
                         <h3>Development Tools</h3>
+
                         <div class="skill-tags">
                             <span>Git</span>
                             <span>GitHub</span>
@@ -443,6 +700,7 @@
                             <span>Docker</span>
                             <span>Linux</span>
                         </div>
+
                     </div>
 
                 </div>
@@ -452,118 +710,228 @@
         </section>
 
 
-        <!-- EXPERIENCE -->
+
+        <!-- =========================================
+             EXPERIENCE SECTION
+        ========================================== -->
+
         <section class="section experience-section" id="experience">
 
             <div class="container">
 
                 <div class="section-heading">
-                    <span class="section-label">03Experience</span>
-                    <h2>Professional <span>Experience</span></h2>
+
+                    <span class="section-label">03 — Experience</span>
+
+                    <h2>
+                        Professional <span>Experience</span>
+                    </h2>
+
                 </div>
 
 
                 <div class="experience-timeline">
 
 
+                    <!-- SALEJANO -->
                     <div class="timeline-item">
+
                         <div class="timeline-marker"></div>
-                        <div class="timeline-date">May 2025 – Present</div>
+
+                        <div class="timeline-date">
+                            May 2025 – Present
+                        </div>
 
                         <div class="timeline-card">
-                            <span class="experience-type">WEB DEVELOPMENT · REMOTE</span>
 
-                            <h3>Web Developer, E-commerce & Digital Solutions</h3>
-                            <h4>Salejano · Zwolle, Netherlands</h4>
+                            <span class="experience-type">
+                                WEB DEVELOPMENT · REMOTE
+                            </span>
+
+                            <h3>
+                                Web Developer, E-commerce & Digital Solutions
+                            </h3>
+
+                            <h4>
+                                Salejano · Zwolle, Netherlands
+                            </h4>
 
                             <ul class="experience-list">
-                                <li>Develop and maintain responsive websites and e-commerce solutions, improving functionality, usability, navigation, and product presentation.</li>
-                                <li>Handle front-end and back-end development, troubleshoot technical issues, and optimize website features and digital workflows.</li>
-                                <li>Collaborate remotely with stakeholders, deliver reliable solutions independently, and manage development requirements with minimal supervision.</li>
+
+                                <li>
+                                    Develop and maintain responsive websites
+                                    and e-commerce solutions, improving
+                                    functionality, usability, navigation,
+                                    and product presentation.
+                                </li>
+
+                                <li>
+                                    Handle front-end and back-end development,
+                                    troubleshoot technical issues, and optimize
+                                    website features and digital workflows.
+                                </li>
+
+                                <li>
+                                    Collaborate remotely with stakeholders,
+                                    deliver reliable solutions independently,
+                                    and manage development requirements
+                                    with minimal supervision.
+                                </li>
+
                             </ul>
+
                         </div>
+
                     </div>
 
 
+
+                    <!-- WFH PRIVE -->
                     <div class="timeline-item">
+
                         <div class="timeline-marker"></div>
-                        <div class="timeline-date">May 2024 – July 2026</div>
+
+                        <div class="timeline-date">
+                            May 2024 – July 2026
+                        </div>
 
                         <div class="timeline-card">
-                            <span class="experience-type">VIRTUAL ASSISTANCE · REMOTE</span>
+
+                            <span class="experience-type">
+                                VIRTUAL ASSISTANCE · REMOTE
+                            </span>
 
                             <h3>Virtual Assistant</h3>
-                            <h4>WFH Prive · Nevada, USA</h4>
+
+                            <h4>
+                                WFH Prive · Nevada, USA
+                            </h4>
 
                             <ul class="experience-list">
-                                <li>Maintained and updated company websites, ensuring accurate content, organized pages, and smooth functionality.</li>
-                                <li>Managed client communications through email and digital channels, responding to inquiries and providing timely assistance.</li>
-                                <li>Provided administrative support through data entry, document management, task coordination, and operational record keeping.</li>
+
+                                <li>
+                                    Maintained and updated company websites,
+                                    ensuring accurate content, organized pages,
+                                    and smooth functionality.
+                                </li>
+
+                                <li>
+                                    Managed client communications through email
+                                    and digital channels, responding to inquiries
+                                    and providing timely assistance.
+                                </li>
+
+                                <li>
+                                    Provided administrative support through
+                                    data entry, document management,
+                                    task coordination, and operational
+                                    record keeping.
+                                </li>
+
                             </ul>
+
                         </div>
+
                     </div>
 
 
+
+                    <!-- OLYMPUS PREMIUM HEALTH -->
                     <div class="timeline-item">
+
                         <div class="timeline-marker"></div>
-                        <div class="timeline-date">November 2022 – April 2024</div>
+
+                        <div class="timeline-date">
+                            November 2022 – April 2024
+                        </div>
 
                         <div class="timeline-card">
-                            <span class="experience-type">WEB DEVELOPMENT · REMOTE</span>
+
+                            <span class="experience-type">
+                                WEB DEVELOPMENT · REMOTE
+                            </span>
 
                             <h3>Web Developer</h3>
-                            <h4>Olympus Premium Health Ltd. · Mildenhall, United Kingdom</h4>
+
+                            <h4>
+                                Olympus Premium Health Ltd. · Mildenhall, United Kingdom
+                            </h4>
 
                             <ul class="experience-list">
-                                <li>Developed and maintained web solutions supporting the organization's digital presence and online operations.</li>
-                                <li>Implemented website updates, functional improvements, and content changes while maintaining a consistent user experience.</li>
-                                <li>Diagnosed and resolved website functionality, layout, compatibility, and performance issues while working remotely.</li>
+
+                                <li>
+                                    Developed and maintained web solutions
+                                    supporting the organization's digital
+                                    presence and online operations.
+                                </li>
+
+                                <li>
+                                    Implemented website updates, functional
+                                    improvements, and content changes while
+                                    maintaining a consistent user experience.
+                                </li>
+
+                                <li>
+                                    Diagnosed and resolved website functionality,
+                                    layout, compatibility, and performance
+                                    issues while working remotely.
+                                </li>
+
                             </ul>
+
                         </div>
+
                     </div>
 
 
+
+                    <!-- TEACHING ASSISTANT -->
                     <div class="timeline-item">
+
                         <div class="timeline-marker"></div>
-                        <div class="timeline-date">August 2022 – January 2024</div>
+
+                        <div class="timeline-date">
+                            August 2022 – January 2024
+                        </div>
 
                         <div class="timeline-card">
-                            <span class="experience-type">ACADEMIC EXPERIENCE · TEACHING</span>
+
+                            <span class="experience-type">
+                                ACADEMIC EXPERIENCE · TEACHING
+                            </span>
 
                             <h3>Teaching Assistant</h3>
-                            <h4>International Standard University · Mohakhali, Dhaka</h4>
+
+                            <h4>
+                                International Standard University · Mohakhali, Dhaka
+                            </h4>
 
                             <ul class="experience-list">
-                                <li>Assisted faculty members with course activities, instructional preparation, student support, and academic coordination.</li>
-                                <li>Guided students in programming and computer-related coursework, explaining technical concepts and supporting practical exercises.</li>
-                                <li>Prepared learning materials and assignments, supported laboratory activities, answered student questions, and maintained academic records.</li>
+
+                                <li>
+                                    Assisted faculty members with course
+                                    activities, instructional preparation,
+                                    student support, and academic coordination.
+                                </li>
+
+                                <li>
+                                    Guided students in programming and
+                                    computer-related coursework, explaining
+                                    technical concepts and supporting
+                                    practical exercises.
+                                </li>
+
+                                <li>
+                                    Prepared learning materials and assignments,
+                                    supported laboratory activities, answered
+                                    student questions, and maintained
+                                    academic records.
+                                </li>
+
                             </ul>
+
                         </div>
-                    </div>
 
-
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-date">Independent Research</div>
-
-                        <div class="timeline-card">
-                            <span class="experience-type">RESEARCH</span>
-
-                            <h3>Independent Researcher</h3>
-                            <h4>Theory-Guided Stacking Ensemble (TG-Stack)</h4>
-
-                            <p>
-                                Developing a researcher-proposed hybrid ensemble methodology
-                                integrating established machine learning algorithms
-                                with theory-guided feature engineering.
-                            </p>
-
-                            <div class="experience-tags">
-                                <span>Machine Learning</span>
-                                <span>Research</span>
-                                <span>Ensemble Methods</span>
-                            </div>
-                        </div>
                     </div>
 
                 </div>
@@ -573,43 +941,69 @@
         </section>
 
 
-        <!-- PROJECTS -->
+
+        <!-- =========================================
+             PROJECTS SECTION
+        ========================================== -->
+
         <section class="section projects-section" id="projects">
 
             <div class="container">
 
                 <div class="section-heading">
-                    <span class="section-label">04Projects</span>
-                    <h2>Selected <span>Work</span></h2>
+
+                    <span class="section-label">04 — Projects</span>
+
+                    <h2>
+                        Selected <span>Work</span>
+                    </h2>
+
                 </div>
 
 
                 <div class="projects-grid">
 
 
+                    <!-- PROJECT 01: DOCUMIND -->
                     <article class="project-card project-featured">
 
                         <div class="project-visual project-visual-docu">
-                            <span class="project-number">01 / FEATURED</span>
+
+                            <span class="project-number">
+                                01 / FEATURED
+                            </span>
 
                             <div class="project-visual-content">
+
                                 <span class="project-visual-icon">▤</span>
+
                                 <h3>DocuMind</h3>
-                                <p>AI-Powered Document Intelligence</p>
+
+                                <p>
+                                    AI-Powered Document Intelligence
+                                </p>
+
                             </div>
 
                             <span class="visual-decoration">AI</span>
+
                         </div>
 
-                        <div class="project-info">
-                            <span class="project-category">AI / FULL-STACK APPLICATION</span>
 
-                            <h3>DocuMind – AI-Powered Document Intelligence System</h3>
+                        <div class="project-info">
+
+                            <span class="project-category">
+                                AI / FULL-STACK APPLICATION
+                            </span>
+
+                            <h3>
+                                DocuMind – AI-Powered Document Intelligence System
+                            </h3>
 
                             <p>
                                 An intelligent document processing application
-                                designed to extract, validate, and manage information
-                                from documents and structured files.
+                                designed to extract, validate, and manage
+                                information from documents and structured files.
                             </p>
 
                             <div class="project-tags">
@@ -620,40 +1014,61 @@
                                 <span>PostgreSQL</span>
                             </div>
 
-                            <a href="https://github.com/Riaz-se/AI-Powered-Document-Intelligence-System"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="project-link">
+                            <a
+                                href="https://github.com/Riaz-se/AI-Powered-Document-Intelligence-System"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link"
+                            >
                                 View on GitHub ↗
                             </a>
+
                         </div>
 
                     </article>
 
 
+
+                    <!-- PROJECT 02: ALOKITO POMBAISH -->
                     <article class="project-card">
 
                         <div class="project-visual project-visual-alokito">
-                            <span class="project-number">02 / WEB APPLICATION</span>
+
+                            <span class="project-number">
+                                02 / WEB APPLICATION
+                            </span>
 
                             <div class="project-visual-content">
+
                                 <span class="project-visual-icon">✦</span>
+
                                 <h3>Alokito Pombaish</h3>
-                                <p>Social Organization Website</p>
+
+                                <p>
+                                    Social Organization Website
+                                </p>
+
                             </div>
 
                             <span class="visual-decoration">AP</span>
+
                         </div>
 
-                        <div class="project-info">
-                            <span class="project-category">WEB DEVELOPMENT</span>
 
-                            <h3>Alokito Pombaish Social Organization</h3>
+                        <div class="project-info">
+
+                            <span class="project-category">
+                                WEB DEVELOPMENT
+                            </span>
+
+                            <h3>
+                                Alokito Pombaish Social Organization
+                            </h3>
 
                             <p>
-                                A responsive organization website with dynamic content
-                                management, project information, gallery, committee,
-                                and donation-related features.
+                                A responsive organization website with dynamic
+                                content management, project information,
+                                gallery, committee, and donation-related features.
                             </p>
 
                             <div class="project-tags">
@@ -664,34 +1079,54 @@
                                 <span>CSS</span>
                             </div>
 
-                            <span class="project-link project-pending">Repository link coming soon</span>
+                            <span class="project-link project-pending">
+                                Repository link coming soon
+                            </span>
+
                         </div>
 
                     </article>
 
 
+
+                    <!-- PROJECT 03: FUEL -->
                     <article class="project-card">
 
                         <div class="project-visual project-visual-fuel">
-                            <span class="project-number">03 / E-COMMERCE</span>
+
+                            <span class="project-number">
+                                03 / E-COMMERCE
+                            </span>
 
                             <div class="project-visual-content">
+
                                 <span class="project-visual-icon">⚡</span>
+
                                 <h3>FUEL</h3>
-                                <p>Electrolyte E-commerce</p>
+
+                                <p>
+                                    Electrolyte E-commerce
+                                </p>
+
                             </div>
 
                             <span class="visual-decoration">F</span>
+
                         </div>
 
+
                         <div class="project-info">
-                            <span class="project-category">E-COMMERCE APPLICATION</span>
+
+                            <span class="project-category">
+                                E-COMMERCE APPLICATION
+                            </span>
 
                             <h3>Fuel E-commerce Website</h3>
 
                             <p>
-                                An e-commerce application featuring product presentation,
-                                order placement, and cash-on-delivery checkout functionality.
+                                An e-commerce application featuring product
+                                presentation, order placement, and
+                                cash-on-delivery checkout functionality.
                             </p>
 
                             <div class="project-tags">
@@ -701,35 +1136,56 @@
                                 <span>JavaScript</span>
                             </div>
 
-                            <span class="project-link project-pending">Repository link coming soon</span>
+                            <span class="project-link project-pending">
+                                Repository link coming soon
+                            </span>
+
                         </div>
 
                     </article>
 
 
+
+                    <!-- PROJECT 04: PORTFOLIO & CV -->
                     <article class="project-card">
 
                         <div class="project-visual project-visual-cv">
-                            <span class="project-number">04 / MANAGEMENT SYSTEM</span>
+
+                            <span class="project-number">
+                                04 / MANAGEMENT SYSTEM
+                            </span>
 
                             <div class="project-visual-content">
+
                                 <span class="project-visual-icon">▣</span>
+
                                 <h3>Portfolio & CV</h3>
-                                <p>Portfolio-CV Management System</p>
+
+                                <p>
+                                    Portfolio-CV Management System
+                                </p>
+
                             </div>
 
                             <span class="visual-decoration">CV</span>
+
                         </div>
 
-                        <div class="project-info">
-                            <span class="project-category">DJANGO APPLICATION</span>
 
-                            <h3>Portfolio & CV Management System</h3>
+                        <div class="project-info">
+
+                            <span class="project-category">
+                                DJANGO APPLICATION
+                            </span>
+
+                            <h3>
+                                Portfolio & CV Management System
+                            </h3>
 
                             <p>
-                                A Django-based application focused on managing
-                                portfolio information and CV-related content
-                                through a web interface.
+                                A Django-based application focused on
+                                managing portfolio information and
+                                CV-related content through a web interface.
                             </p>
 
                             <div class="project-tags">
@@ -739,27 +1195,34 @@
                                 <span>Database</span>
                             </div>
 
-                            <a href="https://github.com/Riaz-se/Portfolio-CV-Management-System"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="project-link">
+                            <a
+                                href="https://github.com/Riaz-se/Portfolio-CV-Management-System"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link"
+                            >
                                 View on GitHub ↗
                             </a>
+
                         </div>
 
                     </article>
 
-
                 </div>
 
 
+                <!-- ALL PROJECTS BUTTON -->
                 <div class="center-action">
-                    <a href="https://github.com/Riaz-se"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="btn btn-outline">
+
+                    <a
+                        href="https://github.com/Riaz-se"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-outline"
+                    >
                         Explore All GitHub Repositories ↗
                     </a>
+
                 </div>
 
             </div>
@@ -767,25 +1230,39 @@
         </section>
 
 
-        <!-- RESEARCH -->
+
+        <!-- =========================================
+             RESEARCH SECTION
+        ========================================== -->
+
         <section class="section research-section" id="research">
 
             <div class="container">
 
                 <div class="section-heading">
-                    <span class="section-label">05Research</span>
-                    <h2>Research & <span>Innovation</span></h2>
+
+                    <span class="section-label">05 — Research</span>
+
+                    <h2>
+                        Research & <span>Innovation</span>
+                    </h2>
+
                 </div>
 
 
                 <article class="research-card">
 
                     <div class="research-top">
-                        <span class="research-badge">INDEPENDENT RESEARCH</span>
+
+                        <span class="research-badge">
+                            INDEPENDENT RESEARCH
+                        </span>
 
                         <span class="research-status">
-                            <i></i> Ongoing · Unpublished
+                            <i></i>
+                            Ongoing · Unpublished
                         </span>
+
                     </div>
 
 
@@ -796,9 +1273,14 @@
                         </div>
 
                         <div>
-                            <span class="small-accent">RESEARCHER-PROPOSED METHODOLOGY</span>
 
-                            <h3>Theory-Guided Stacking Ensemble (TG-Stack)</h3>
+                            <span class="small-accent">
+                                RESEARCHER-PROPOSED METHODOLOGY
+                            </span>
+
+                            <h3>
+                                Theory-Guided Stacking Ensemble (TG-Stack)
+                            </h3>
 
                             <p>
                                 A customized hybrid ensemble methodology
@@ -806,6 +1288,7 @@
                                 algorithms with theory-guided feature engineering
                                 to develop a structured predictive architecture.
                             </p>
+
                         </div>
 
                     </div>
@@ -814,6 +1297,7 @@
                     <div class="research-details">
 
                         <div>
+
                             <h4>Theoretical Foundations</h4>
 
                             <div class="research-tags">
@@ -821,26 +1305,44 @@
                                 <span>UTAUT</span>
                                 <span>Stimulus–Organism–Response (S-O-R)</span>
                             </div>
+
                         </div>
 
 
                         <div>
+
                             <h4>Research References</h4>
 
                             <ul class="reference-list">
-                                <li>Karpatne et al. (2017) — Theory-Guided Data Science</li>
-                                <li>Breiman (1996) — Stacked Regressions</li>
-                                <li>Ting & Witten (1999) — Issues in Stacked Generalization</li>
+
+                                <li>
+                                    Karpatne et al. (2017) —
+                                    Theory-Guided Data Science
+                                </li>
+
+                                <li>
+                                    Breiman (1996) —
+                                    Stacked Regressions
+                                </li>
+
+                                <li>
+                                    Ting & Witten (1999) —
+                                    Issues in Stacked Generalization
+                                </li>
+
                             </ul>
+
                         </div>
 
                     </div>
 
 
-                    <a href="https://github.com/Riaz-se/TG-STACK"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="project-link">
+                    <a
+                        href="https://github.com/Riaz-se/TG-STACK"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link"
+                    >
                         Explore Research Repository ↗
                     </a>
 
@@ -851,79 +1353,166 @@
         </section>
 
 
-        <!-- EDUCATION -->
+
+        <!-- =========================================
+             EDUCATION SECTION
+        ========================================== -->
+
         <section class="section education-section" id="education">
 
             <div class="container">
 
                 <div class="section-heading">
-                    <span class="section-label">06Education</span>
-                    <h2>Academic <span>Background</span></h2>
+
+                    <span class="section-label">06 — Education</span>
+
+                    <h2>
+                        Academic <span>Background</span>
+                    </h2>
+
                 </div>
 
 
+                <!-- EDUCATION -->
                 <div class="education-grid">
 
                     <article class="education-card">
-                        <span class="education-year">2026</span>
-                        <span class="education-level">MASTER'S DEGREE</span>
 
-                        <h3>M.Sc. in Software Engineering</h3>
-                        <h4>Daffodil International University</h4>
-                        <p>Software Engineering</p>
+                        <span class="education-year">2026</span>
+
+                        <span class="education-level">
+                            MASTER'S DEGREE
+                        </span>
+
+                        <h3>
+                            M.Sc. in Software Engineering
+                        </h3>
+
+                        <h4>
+                            Daffodil International University
+                        </h4>
+
+                        <p>
+                            Software Engineering
+                        </p>
+
                     </article>
 
 
                     <article class="education-card">
-                        <span class="education-year">2024</span>
-                        <span class="education-level">BACHELOR'S DEGREE</span>
 
-                        <h3>B.Sc. in Computer Science & Engineering</h3>
-                        <h4>International Standard University</h4>
-                        <p>Computer Science & Engineering</p>
+                        <span class="education-year">2024</span>
+
+                        <span class="education-level">
+                            BACHELOR'S DEGREE
+                        </span>
+
+                        <h3>
+                            B.Sc. in Computer Science & Engineering
+                        </h3>
+
+                        <h4>
+                            International Standard University
+                        </h4>
+
+                        <p>
+                            Computer Science & Engineering
+                        </p>
+
                     </article>
 
                 </div>
 
 
+
+                <!-- CERTIFICATIONS AND TRAINING -->
                 <div class="training-heading">
-                    <span class="small-accent">CONTINUOUS DEVELOPMENT</span>
-                    <h3>Certifications & Training</h3>
+
+                    <span class="small-accent">
+                        CONTINUOUS DEVELOPMENT
+                    </span>
+
+                    <h3>
+                        Certifications & Training
+                    </h3>
+
                 </div>
 
 
                 <div class="training-list">
 
+
+                    <!-- TRAINING 01 -->
                     <div class="training-item">
+
                         <span class="training-icon">01</span>
 
                         <div>
-                            <h4>Python Programming – Advanced Python, Django & Data Analysis</h4>
-                            <p>Skills Development Authority (SICIP) · BITM</p>
-                            <small>August 2026 – November 2026 · Completed</small>
+
+                            <h4>
+                                Python Programming – Advanced Python, Django & Data Analysis
+                            </h4>
+
+                            <p>
+                                Skills Development Authority (SICIP) · BITM
+                            </p>
+
+                            <small>
+                                August 2026 – November 2026 · Completed
+                            </small>
+
                         </div>
+
                     </div>
 
 
+
+                    <!-- TRAINING 02 -->
                     <div class="training-item">
+
                         <span class="training-icon">02</span>
 
                         <div>
-                            <h4>AWS Educate – Getting Started with Database & Compute</h4>
-                            <p>Amazon Web Services (AWS)</p>
-                            <small>December 2023</small>
+
+                            <h4>
+                                AWS Educate – Getting Started with Database & Compute
+                            </h4>
+
+                            <p>
+                                Amazon Web Services (AWS)
+                            </p>
+
+                            <small>
+                                December 2023
+                            </small>
+
                         </div>
+
                     </div>
 
 
+
+                    <!-- TRAINING 03 -->
                     <div class="training-item">
+
                         <span class="training-icon">03</span>
 
                         <div>
-                            <h4>Web Development Fundamentals – HTML, CSS, JavaScript & jQuery</h4>
-                            <p>SoloLearn</p>
-                            <small>December 2021</small>
+
+                            <h4>
+                                Web Development Fundamentals – HTML, CSS, JavaScript & jQuery
+                            </h4>
+
+                            <p>
+                                SoloLearn
+                            </p>
+
+                            <small>
+                                December 2021
+                            </small>
+
                         </div>
+
                     </div>
 
                 </div>
@@ -933,22 +1522,35 @@
         </section>
 
 
-        <!-- CONTACT -->
+
+        <!-- =========================================
+             CONTACT SECTION
+        ========================================== -->
+
         <section class="section contact-section" id="contact">
 
             <div class="container">
 
                 <div class="section-heading">
-                    <span class="section-label">07Contact</span>
-                    <h2>Let's <span>Connect</span></h2>
+
+                    <span class="section-label">07 — Contact</span>
+
+                    <h2>
+                        Let's <span>Connect</span>
+                    </h2>
+
                 </div>
 
 
                 <div class="contact-panel">
 
+
+                    <!-- CONTACT CONTENT -->
                     <div class="contact-content">
 
-                        <span class="small-accent">GET IN TOUCH</span>
+                        <span class="small-accent">
+                            GET IN TOUCH
+                        </span>
 
                         <h2>
                             Let's build something <span>meaningful.</span>
@@ -956,50 +1558,77 @@
 
                         <p>
                             Interested in working together, discussing a project,
-                            or exploring research opportunities? I'd be glad to connect.
+                            or exploring research opportunities?
+                            I'd be glad to connect.
                         </p>
 
-                        <a href="mailto:riazul.islam.se@gmail.com"
-                           class="btn btn-primary">
+                        <a
+                            href="mailto:riazul.islam.se@gmail.com"
+                            class="btn btn-primary"
+                        >
                             Send Me an Email ↗
                         </a>
 
                     </div>
 
 
+
+                    <!-- CONTACT DETAILS -->
                     <div class="contact-details">
 
+
                         <div class="contact-item">
+
                             <span>Email</span>
+
                             <a href="mailto:riazul.islam.se@gmail.com">
                                 riazul.islam.se@gmail.com ↗
                             </a>
+
                         </div>
 
 
+
                         <div class="contact-item">
+
                             <span>GitHub</span>
-                            <a href="https://github.com/Riaz-se"
-                               target="_blank"
-                               rel="noopener noreferrer">
+
+                            <a
+                                href="https://github.com/Riaz-se"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
                                 github.com/Riaz-se ↗
                             </a>
+
                         </div>
 
 
+
                         <div class="contact-item">
+
                             <span>LinkedIn</span>
-                            <a href="https://www.linkedin.com/in/hasan-mahadi-riaz/"
-                               target="_blank"
-                               rel="noopener noreferrer">
+
+                            <a
+                                href="https://www.linkedin.com/in/hasan-mahadi-riaz/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
                                 Connect on LinkedIn ↗
                             </a>
+
                         </div>
 
 
+
                         <div class="contact-item">
+
                             <span>Professional Focus</span>
-                            <strong>Full Stack Development · AI/ML Research</strong>
+
+                            <strong>
+                                Software Engineering · AI/ML Research
+                            </strong>
+
                         </div>
 
                     </div>
@@ -1013,65 +1642,104 @@
     </main>
 
 
-    <!-- FOOTER -->
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
     <footer class="footer">
 
         <div class="container footer-main">
 
+
+            <!-- FOOTER BRAND -->
             <div class="footer-brand">
-                <a href="#home" class="logo">Riaz<span>.</span></a>
+
+                <a href="#home" class="logo">
+                    Riaz<span>.</span>
+                </a>
 
                 <p>
                     Building intelligent software solutions through
                     engineering, research, and continuous learning.
                 </p>
+
             </div>
 
 
+
+            <!-- FOOTER NAVIGATION -->
             <div class="footer-links">
+
                 <h4>Explore</h4>
+
                 <a href="#about">About</a>
                 <a href="#experience">Experience</a>
                 <a href="#projects">Projects</a>
                 <a href="#research">Research</a>
+
             </div>
 
 
+
+            <!-- FOOTER SOCIAL LINKS -->
             <div class="footer-links">
+
                 <h4>Connect</h4>
 
-                <a href="https://github.com/Riaz-se"
-                   target="_blank"
-                   rel="noopener noreferrer">
+                <a
+                    href="https://github.com/Riaz-se"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
                     GitHub ↗
                 </a>
 
-                <a href="https://www.linkedin.com/in/hasan-mahadi-riaz/"
-                   target="_blank"
-                   rel="noopener noreferrer">
+                <a
+                    href="https://www.facebook.com/RiazDbhaijaan"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Facebook ↗
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/hasan-mahadi-riaz/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
                     LinkedIn ↗
                 </a>
 
                 <a href="mailto:riazul.islam.se@gmail.com">
                     Email ↗
                 </a>
+
             </div>
 
         </div>
 
 
+
+        <!-- FOOTER BOTTOM -->
         <div class="container footer-bottom">
+
             <p>
                 © <span id="current-year"></span>
                 Md. Riazul Islam. All rights reserved.
             </p>
 
-            <a href="#home">Back to top ↑</a>
+            <a href="#home">
+                Back to top ↑
+            </a>
+
         </div>
 
     </footer>
 
 
+
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
