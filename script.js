@@ -1,27 +1,26 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    // =====================================================
-    // 1. PRELOADER
-    // =====================================================
+// =====================================================
+// 1. PRELOADER
+// =====================================================
 
-    const preloader = document.querySelector(".preloader");
+const preloader = document.querySelector(".preloader");
 
-    function hidePreloader() {
-        if (preloader) {
-            preloader.classList.add("hide");
-            preloader.style.opacity = "0";
-            preloader.style.visibility = "hidden";
-            preloader.style.pointerEvents = "none";
-        }
-    }
-
+function hidePreloader() {
     if (preloader) {
-        window.addEventListener("load", hidePreloader, { once: true });
-
-        // Safety fallback: never keep the website blocked.
-        setTimeout(hidePreloader, 1800);
+        preloader.classList.add("hide");
     }
+}
+
+if (preloader) {
+    window.addEventListener("load", () => {
+        setTimeout(hidePreloader, 900);
+    }, { once: true });
+
+    // Safety fallback
+    setTimeout(hidePreloader, 2500);
+}
 
 
     // =====================================================
